@@ -1,0 +1,9 @@
+[project]
+name = "local-video-summary-tool"
+version = "0.1.0"
+description = "Local web app for video transcription and DeepSeek summaries"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 120
